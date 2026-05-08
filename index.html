@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">   
+<style>
+    h1{
+      text-align: center;
+      font-size: 2rem;
+    }
+    h1:hover{
+        color: blue;
+    }
+</style>
+</head>
+<body class="bg-primary">
+<div class="container border mt-5 p-5 bg-light rounded-4">
+    <h1 >Event Registration</h1>
+<form class="h-100">
+      <div class="mb-3 w-75">
+    <label for="exampleInputEmail1" class="form-label">Full Name </label>
+    <input type="text" class="form-control border border-top border-primary rounded-3 form-contorl-hover" id="exampleInputEmail1" aria-describedby="emailHelp" name="name">
+    <div id="emailHelp" class="form-text"></div>
+  </div>
+  <div class="mb-3 w-75">
+    <label for="exampleInputEmail1" class="form-label">Email address</label>
+    <input type="email" class="form-control border border-top border-primary rounded-3" id="exampleInputEmail1" aria-describedby="emailHelp" name="email address">
+    <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+  </div>
+  <div class="mb-3 w-75">
+    <label for="exampleInputPassword1" class="form-label">Phone No</label>
+    <input type="number" class="form-control border border-top border-primary rounded-3" id="exampleInputPassword1" name="phone no">
+  </div>
+    <div class="mb-3 w-75">
+    <label for="exampleInputPassword1" class="form-label">Event Section</label>
+       <select class="form-select border border-top border-primary rounded-3" aria-label="Default select example">
+  <option selected>Open this select menu</option>
+  <option value="1">Marriage</option>
+  <option value="2">Dinner</option>
+  <option value="3">Engement</option>
+  <option value="3">Haldi</option>
+       </select>
+  </div>
+
+    <div class="mb-3 ">
+    <label for="exampleInputPassword1" class="form-label">Ticket Type</label>
+    <div class="form-check form-check-inline">
+  <input class="form-check-input" type="radio" name="inlineRadioOptions" id="inlineRadio1" value="option1">
+  <label class="form-check-label " for="inlineRadio1">Premium</label>
+</div>
+<div class="form-check form-check-inline">
+  <input class="form-check-input" type="radio" name="inlineRadioOptions" id="inlineRadio2" value="option2">
+  <label class="form-check-label" for="inlineRadio2">Normal</label>
+</div>
+  </div>
+
+    <div class="mb-3 w-25">
+    <label for="exampleInputPassword1" class="form-label">Agree To terms :</label>
+    <div class="form-check">
+  <input class="form-check-input" type="checkbox" value="" id="checkDefault">
+  <label class="form-check-label" for="checkDefault">
+     Age Restrictions 
+  </label>
+</div>
+<div class="form-check">
+  <input class="form-check-input" type="checkbox" value="" id="checkChecked" checked>
+  <label class="form-check-label" for="checkChecked">
+    Checked checkbox
+  </label>
+</div>
+    <div class="form-check">
+  <input class="form-check-input" type="checkbox" value="" id="checkDefault">
+  <label class="form-check-label" for="checkDefault">
+    Rights to Record allow to take photos and videos
+  </label>
+</div>
+
+<div class="form-check">
+  <input class="form-check-input" type="checkbox" value="" id="checkChecked" checked>
+  <label class="form-check-label" for="checkChecked">
+    Booking and Payment before event date
+  </label>
+</div>
+  </div>
+
+  <div class="mb-3 form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">Check out all condition are confirm</label>
+  </div>
+  <button type="submit" class="btn btn-primary ">Submit</button>
+</form>
+</div>
+
+
+ <h1>custmer details</h1>
+<table class="table">
+  <thead>
+    <tr>
+      <th scope="col">S.no</th>
+      <th scope="col">Name</th>
+      <th scope="col">email</th>
+      <th scope="col">event</th>
+      <th scope="col">Ticket type</th>
+      <th scope="col">status</th>
+
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">1</th>
+      <td>balu</td>
+      <td>balu@gamil.com</td>
+      <td>haldi</td>
+      <td>normal</td>
+      <td>done</td>
+      
+    </tr>
+    <tr>
+      <th scope="row">2</th>
+      <td>renuka</td>
+      <td>renuka@gamil.com</td>
+      <td>dinner</td>
+      <td>Premium</td>
+      <td>Pending</td>
+
+
+    </tr>
+    <tr>
+      <th scope="row">3</th>
+      <td>mukesh </td>
+      <td>mukesh@gamil.com</td>
+      <td>marriage</td>
+      <td>premium</td>
+      <td>Pending</td>
+    </tr>
+  </tbody>
+</table>
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>  
+</body>
+</html>
